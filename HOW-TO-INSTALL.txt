@@ -1,0 +1,48 @@
+QULI / MAZDOOR CARD - PHONE APP: HOW TO PUT IT ON PHONES
+=======================================================
+
+The app is a set of files in this folder. It has to be put on a free website once
+(GitHub Pages). Then any phone opens the link and installs it like an app.
+No Play Store needed. No card data is kept on GitHub: only the app itself.
+
+A) PUT THE APP ONLINE (one time, about 10 minutes, on a computer)
+  1. Go to github.com and make a free account (use the office email).
+  2. Press "+" (top right) > "New repository".
+     Name: quli-card     Select: Public     Press "Create repository".
+  3. Click "uploading an existing file". Drag ALL files from this folder
+     (index.html, app.js, card.js, qrcode.js, jspdf.min.js, nastaliq.woff2,
+      manifest.json, sw.js, icon-192.png, icon-512.png) and press "Commit changes".
+  4. Go to Settings > Pages. Under "Branch" choose "main" and "/ (root)" > Save.
+  5. Wait 1-2 minutes. The app link will be:
+        https://YOUR-GITHUB-NAME.github.io/quli-card/
+     The secret key is NOT in these files; it is typed on each phone.
+
+B) ONLINE STORAGE (Google Sheet) - if not done already
+  Follow taftan-qr-server/SETUP.txt (same Code.gs as before; nothing changes).
+
+C) INSTALL ON EACH PHONE
+  Android (Chrome): open the link > menu (3 dots) > "Install app" / "Add to Home screen".
+  iPhone (Safari):  open the link > Share button > "Add to Home Screen".
+  Then open the app > Settings (gear icon) > paste the Web App URL + secret key
+  > "Test connection" must say Connected.
+  Also add the office logo / AC signature image here if wanted.
+
+USING THE APP
+  1. Take photo (rear camera opens). Use the zoom slider and drag to centre the face.
+  2. Type Name, Father Name, CNIC. S. No. fills itself (it goes up by 1 each card).
+  3. Press "Save & Make Card". The record + photo upload to the Google Sheet,
+     and the PDF (front + back) is saved to the phone's Downloads folder.
+  4. "Share" sends the PDF to WhatsApp / the computer connected to the card printer.
+
+NO SIGNAL?
+  The card PDF is still made. The record waits on the phone and uploads by itself
+  when internet returns (or press "Upload now" on the orange bar).
+  The QR code starts working once the upload is done.
+
+MORE THAN ONE PHONE?
+  Each phone counts its own S. No. Give each phone its own range, e.g. phone 1
+  starts at 0001, phone 2 starts at 5001 (just type the first number once).
+
+UPDATING THE APP LATER
+  Upload the changed files to the same GitHub repository. In sw.js change
+  "quli-card-v1" to "quli-card-v2" so phones pick up the new version.
