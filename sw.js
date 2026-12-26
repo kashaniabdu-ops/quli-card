@@ -1,5 +1,5 @@
 // Keeps the app working without internet. Change VERSION after updating any file.
-const VERSION = "quli-card-v2";
+const VERSION = "quli-card-v4";
 const FILES = ["./", "index.html", "app.js", "card.js", "qrcode.js", "jspdf.min.js", "nastaliq.woff2",
                "manifest.json", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
